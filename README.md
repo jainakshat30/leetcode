@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/jainakshat30/leetcode/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/jainakshat30/leetcode/tree/master/0120-triangle) |
 | [0136-single-number](https://github.com/jainakshat30/leetcode/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/jainakshat30/leetcode/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/jainakshat30/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/jainakshat30/leetcode/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/jainakshat30/leetcode/tree/master/0198-house-robber) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/jainakshat30/leetcode/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/jainakshat30/leetcode/tree/master/0137-single-number-ii) |
 | [0287-find-the-duplicate-number](https://github.com/jainakshat30/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/jainakshat30/leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Pigeonhole Principle
