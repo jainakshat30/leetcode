@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/jainakshat30/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/jainakshat30/leetcode/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/jainakshat30/leetcode/tree/master/0120-triangle) |
+| [0128-longest-consecutive-sequence](https://github.com/jainakshat30/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/jainakshat30/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/jainakshat30/leetcode/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/jainakshat30/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/jainakshat30/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0142-linked-list-cycle-ii](https://github.com/jainakshat30/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/jainakshat30/leetcode/tree/master/0169-majority-element) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/jainakshat30/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/jainakshat30/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/jainakshat30/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/jainakshat30/leetcode/tree/master/0547-number-of-provinces) |
 ## Stack
