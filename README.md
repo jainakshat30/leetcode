@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/jainakshat30/leetcode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/jainakshat30/leetcode/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/jainakshat30/leetcode/tree/master/1406-stone-game-iii) |
+| [1463-cherry-pickup-ii](https://github.com/jainakshat30/leetcode/tree/master/1463-cherry-pickup-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/jainakshat30/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/jainakshat30/leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/jainakshat30/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/jainakshat30/leetcode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/jainakshat30/leetcode/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/jainakshat30/leetcode/tree/master/1406-stone-game-iii) |
+| [1463-cherry-pickup-ii](https://github.com/jainakshat30/leetcode/tree/master/1463-cherry-pickup-ii) |
 | [1510-stone-game-iv](https://github.com/jainakshat30/leetcode/tree/master/1510-stone-game-iv) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/jainakshat30/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Recursion
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/jainakshat30/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/jainakshat30/leetcode/tree/master/0064-minimum-path-sum) |
 | [0200-number-of-islands](https://github.com/jainakshat30/leetcode/tree/master/0200-number-of-islands) |
+| [1463-cherry-pickup-ii](https://github.com/jainakshat30/leetcode/tree/master/1463-cherry-pickup-ii) |
 ## Quicksort
 |  |
 | ------- |
